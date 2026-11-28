@@ -1,0 +1,19 @@
+# marketplace-handoff-qa-doc-qa-marketplace-typescript-m
+
+> Typed document question answering service for auditable marketplace order handoffs.
+
+## What this repository proves
+
+User outcome: Indexes marketplace records and returns reranked evidence with an explicit handoff decision.
+Use case: marketplace document QA
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `new OpenAI({ apiKey, baseURL })`
+
+Infrai capabilities used: embeddings, vector.collection.create, vector.upsert, vector.query, ai.rerank
+Runnable entry points: see README.md
+Verification sources: `test/handoff_answer.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt

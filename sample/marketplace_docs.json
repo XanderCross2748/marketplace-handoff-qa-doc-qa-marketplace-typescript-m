@@ -1,0 +1,20 @@
+[
+  {
+    "document_id": "seller-ceramics-7",
+    "document_kind": "seller_asset",
+    "title": "Walnut lamp listing pack",
+    "text": "The seller supplied walnut-finish photos, dimensions, and the approved care sheet for lamp WL-7."
+  },
+  {
+    "document_id": "buyer-order-104",
+    "document_kind": "buyer_update",
+    "title": "Buyer approval for MH-104",
+    "text": "The buyer approved the walnut finish and confirmed the delivery address for order MH-104."
+  },
+  {
+    "document_id": "handoff-order-104",
+    "document_kind": "order_handoff",
+    "title": "Fulfillment handoff MH-104",
+    "text": "Order MH-104 transfers to fulfillment Friday. Use the approved care sheet and walnut product photos in the parcel record."
+  }
+]

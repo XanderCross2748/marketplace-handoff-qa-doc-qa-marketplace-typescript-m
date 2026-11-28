@@ -1,0 +1,23 @@
+{
+  "name": "marketplace-handoff-qa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env --experimental-strip-types src/marketplace_qa.ts",
+    "ingest": "node --env-file=.env --experimental-strip-types src/ingest_marketplace_docs.ts",
+    "test": "node --experimental-strip-types --test test/handoff_answer.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "openai": "^5.12.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}
